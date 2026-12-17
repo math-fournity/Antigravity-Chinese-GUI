@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+*.log
+.venv/
+dist/
+build/
+
+# Personal backups, modification logs, audit trails, and local service runtime state stay inside repo docs/ only (never pushed to git)
+docs/backups/*
+!docs/backups/.gitkeep
+docs/logs/*
+!docs/logs/.gitkeep
+docs/audit/*
+!docs/audit/.gitkeep
+docs/state/*
+!docs/state/.gitkeep
